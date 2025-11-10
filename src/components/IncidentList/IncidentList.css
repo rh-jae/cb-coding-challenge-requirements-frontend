@@ -1,0 +1,17 @@
+.incident-list {
+  list-style: none;
+  padding: 0;
+}
+.incident-list-item {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+  transition: background 0.2s;
+}
+.incident-list-item:hover {
+  background-color: #e0f7fa;
+}
+.incident-list-item img {
+  margin-right: 12px;
+}
